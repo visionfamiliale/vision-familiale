@@ -1,0 +1,362 @@
+/* --- Style général --- */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* --- Header --- */
+.site-header {
+  background-color: #0f355b; /* bleu foncé Vision Familiale */
+  color: white;
+  padding: 15px 0;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.brand img {
+  width: 50px;
+  height: 50px;
+}
+
+.brand h1 {
+  font-size: 22px;
+  margin: 0;
+}
+
+.menu ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 25px;
+}
+
+.menu a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s;
+}
+
+.menu a:hover {
+  color: #a4c9ff; /* effet au survol */
+}
+
+
+/* --- Section Hero --- */
+.hero {
+  background-image: url('images/hero-bg.jpg'); /* image de fond */
+  background-size: cover;
+  background-position: center;
+  color: white;
+  text-align: center;
+  padding: 120px 20px;
+  position: relative;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0, 0, 0, 0.5); /* effet sombre sur l’image */
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.hero h2 {
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 18px;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+/* --- Boutons --- */
+.btn {
+  display: inline-block;
+  padding: 12px 25px;
+  border-radius: 5px;
+  font-weight: bold;
+  text-decoration: none;
+  transition: background 0.3s;
+}
+
+.btn-primary {
+  background-color: #0f355b;
+  color: white;
+}
+
+.btn-primary:hover {
+  background-color: #1d4e89;
+}
+
+.btn-secondary {
+  background-color: white;
+  color: #0f355b;
+  border: 2px solid #0f355b;
+}
+
+.btn-secondary:hover {
+  background-color: #a4c9ff;
+  color: #0f355b;
+}
+
+/* --- Section À propos --- */
+.about {
+  padding: 80px 20px;
+  background-color: #f4f6f8;
+}
+
+.about-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.about-image img {
+  width: 100%;
+  max-width: 500px;
+  border-radius: 10px;
+}
+
+.about-text {
+  flex: 1;
+}
+
+.about-text h2 {
+  font-size: 32px;
+  margin-bottom: 20px;
+  color: #0f355b;
+}
+
+.about-text p {
+  font-size: 16px;
+  line-height: 1.7;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+/* Pour que ce soit responsive */
+@media (max-width: 768px) {
+  .about-inner {
+    flex-direction: column;
+  }
+  .about-image img {
+    max-width: 100%;
+  }
+}
+
+
+/* --- Section Services --- */
+.services {
+  padding: 80px 20px;
+  text-align: center;
+  background-color: #ffffff;
+}
+
+.services h2 {
+  font-size: 32px;
+  color: #0f355b;
+  margin-bottom: 50px;
+}
+
+.service-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+
+.service-card {
+  background-color: #f4f6f8;
+  padding: 30px 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.service-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+.service-card img {
+  width: 60px;
+  height: 60px;
+  margin-bottom: 20px;
+}
+
+.service-card h3 {
+  color: #0f355b;
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.service-card p {
+  color: #333;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+/* --- Section Projets / Réalisations --- */
+.projects {
+  padding: 80px 20px;
+  background-color: #f4f6f8;
+  text-align: center;
+}
+
+.projects h2 {
+  font-size: 32px;
+  color: #0f355b;
+  margin-bottom: 50px;
+}
+
+.project-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+
+.project-card {
+  background-color: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+}
+
+.project-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.project-card h3 {
+  font-size: 20px;
+  color: #0f355b;
+  margin: 15px 0 10px;
+}
+
+.project-card p {
+  font-size: 15px;
+  color: #333;
+  padding: 0 15px 20px;
+  line-height: 1.6;
+}
+
+
+/* --- Section Contact --- */
+.contact {
+  padding: 80px 20px;
+  background-color: #ffffff;
+}
+
+.contact-inner {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  justify-content: space-between;
+}
+
+.contact-info {
+  flex: 1;
+  min-width: 280px;
+}
+
+.contact-info h2 {
+  color: #0f355b;
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.contact-info p {
+  font-size: 16px;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.contact-form {
+  flex: 1;
+  min-width: 280px;
+  background-color: #f4f6f8;
+  padding: 30px;
+  border-radius: 10px;
+}
+
+.contact-form h3 {
+  color: #0f355b;
+  margin-bottom: 20px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 15px;
+}
+
+.contact-form button {
+  width: 100%;
+}
+
+/* --- Footer --- */
+.site-footer {
+  background-color: #0f355b;
+  color: white;
+  text-align: center;
+  padding: 20px 10px;
+  margin-top: 50px;
+}
+
+.footer-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.social-links a img {
+  width: 25px;
+  height: 25px;
+  margin: 0 8px;
+  transition: transform 0.3s;
+}
+
+.social-links a img:hover {
+  transform: scale(1.2);
+}
